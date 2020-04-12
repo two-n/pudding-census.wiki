@@ -1,0 +1,1 @@
+This project is frameworkless. It uses D3 + vanilla JS using an `init()`/`setState()`/`update()` paradigm. It is bundled with Parcel (comes with the Pudding's starter repo). Most of the code for this specific project (as opposed to Pudding boilerplate) is in `src/js/graphic.js`.
